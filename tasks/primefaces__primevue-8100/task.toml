@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/primefaces__primevue-8100"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Multiselect: MultiSelect checkboxes disappear when optionGroupLabel is set without group data"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:00498a079a15ccc891591d0dd583b9c3202ba3c819c0e8457957e75525b1372e"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

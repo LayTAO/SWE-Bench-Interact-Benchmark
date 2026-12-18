@@ -1,0 +1,43 @@
+{
+  "expected_fixed_state": {
+    "bug_predicate": false
+  },
+  "instance_id": "motiondivision__motion-3232",
+  "observation_channels": [
+    "Conversion output text",
+    "Subject inline transform writes and computed transform at the sampled times",
+    "Subject and control bounding rectangles relative to stationary origins"
+  ],
+  "observed_buggy_state": {
+    "bug_predicate": true
+  },
+  "preconditions": [
+    "The exact Base or Fixed subject state is the only state input changed between runs."
+  ],
+  "schema_version": "1.0",
+  "source": "Issue #3232 return-to-zero interaction and the original calc() conversion check",
+  "states": [
+    {
+      "actions": [
+        "Load the frozen reproduction."
+      ],
+      "checkpoints": [
+        "The conversion page and both Motion boxes load. Each box has a stationary marker at its own origin."
+      ],
+      "name": "initial"
+    },
+    {
+      "actions": [
+        "Click Re-run and read the variable-division, numeric-division and multiplication outputs.",
+        "Click Return to origin. Both boxes animate to x = 0 over one second with linear easing. The subject starts at a CSS variable containing a division equal to 100 px; the control starts at a numeric 100 px.",
+        "Advance both animations together through 61 positions, from 0 to 1000 ms in 1/60-second increments rounded to the nearest millisecond. After each seek, wait for two animation frames and measure each box's left edge relative to its own origin."
+      ],
+      "checkpoints": [
+        "All three conversion outputs are nonempty. Check the two division outputs for a zero divisor.",
+        "The control follows 100, 75, 50, 25 and 0 CSS px. Compare subject and control at the three intermediate checkpoints with a 0.5 CSS px tolerance.",
+        "Record the first observed subject inline transform containing NaN, including its animation time. Independently check the subject is within 0.5 CSS px of its origin at 1000 ms."
+      ],
+      "name": "triggered"
+    }
+  ]
+}

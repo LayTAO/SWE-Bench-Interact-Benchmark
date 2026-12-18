@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2505"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: DropdownMenu: Sub Trigger doesn't handle hovering correctly as of 2.9.1"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:f481827ad5fc7e9d1f3ba3c2fb692fe627c067af381a9affcad9f07f2e3b1e29"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

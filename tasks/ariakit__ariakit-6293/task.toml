@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ariakit__ariakit-6293"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "FormPush autoFocusOnClick focuses the previous field, and permanently stops working for arrays that start empty"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:7e4dd15ffb30b997b4790978e5c1ce4118d788a5cc51f9e6a337aca70aa09691"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

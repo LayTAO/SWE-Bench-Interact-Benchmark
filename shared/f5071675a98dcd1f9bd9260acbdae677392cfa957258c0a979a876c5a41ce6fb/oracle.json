@@ -1,0 +1,29 @@
+{
+  "bug_predicate": {
+    "all": [
+      "environment_valid == true",
+      "trigger_valid == true",
+      "bug_observed == true"
+    ]
+  },
+  "environment_gate": [
+    "The app and exact subject artifact load without a page crash.",
+    "All three conversion outputs are available, and the numeric control follows the one-second linear return from 100 CSS px to zero."
+  ],
+  "expected": {
+    "bug_observed": false,
+    "fixed_checks": [
+      "Neither division conversion contains a zero divisor.",
+      "At 250, 500 and 750 ms, the subject's displacement is within 0.5 CSS px of the control's displacement.",
+      "No observed inline transform on the subject contains NaN during the replay.",
+      "At 1000 ms, the subject's displacement from its stationary origin is within 0.5 CSS px of zero."
+    ]
+  },
+  "instance_id": "motiondivision__motion-3232",
+  "predicate_id": "issue_motiondivision_motion_3232_bug_predicate",
+  "schema_version": "1.0",
+  "trigger_gate": [
+    "Re-run executes the conversion and Return to origin starts both animations.",
+    "The subject and control are sampled on the same animation clock."
+  ]
+}

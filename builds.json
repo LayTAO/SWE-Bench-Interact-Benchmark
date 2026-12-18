@@ -2,9 +2,10 @@
   "adobe__react-spectrum-10092": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:a310716e171d40f0f361eeeaf61cfc955db68f237a832fe64c7861ea4da1744b",
       "dockerfile": "tasks/adobe__react-spectrum-10092/environment/Dockerfile",
       "dockerfile_sha256": "dc9b49e9c8bbc43605e9fc364185b35bfbe60f54dab80c7812c5c2eda975bf5b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "7ef230221c459a0d8cd31f7a1e202ad4867bdb2f"
     },
     "verifier": {
@@ -18,9 +19,10 @@
   "adobe__react-spectrum-2181": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:399acd37700a06c56b9907af64efede3a2eae43363a1e82c525a7575a19cedd5",
       "dockerfile": "tasks/adobe__react-spectrum-2181/environment/Dockerfile",
       "dockerfile_sha256": "ea862c7e5a0def8b75f5643badb7cb3a0ecf979a9572a324446d5388c99d912e",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f847cd08b59ec7aa42b5f8bdd6b456738b9497ed"
     },
     "verifier": {
@@ -34,9 +36,10 @@
   "adobe__react-spectrum-5102": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:445959428bd4822d49d642e46e1a0f041091fd2200e29b050356af9b5126113f",
       "dockerfile": "tasks/adobe__react-spectrum-5102/environment/Dockerfile",
       "dockerfile_sha256": "6fcbd48d89d23fa5033a6defbae70e57b7cbf10fe24e8cdeaaf156e17cb434b7",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "77b3442e4150116f3d35995b5a98b582d9e6f231"
     },
     "verifier": {
@@ -50,9 +53,10 @@
   "adobe__react-spectrum-5338": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:66a22418676fb0eeb9e86b1af132adbdb01f07ec6423e87d22e367aeba890614",
       "dockerfile": "tasks/adobe__react-spectrum-5338/environment/Dockerfile",
       "dockerfile_sha256": "e2981e1abaaddaad2a68f41a71070ee7e1637090958c4324af64a2224094495e",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1a2b8f860ef2cee6aa579aa6b5e7032ca3be1cb1"
     },
     "verifier": {
@@ -66,9 +70,10 @@
   "adobe__react-spectrum-5692": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:da6ac3e882c99b1701c8e88f9a2921d102ad499d1fdc95bc67e62b0597003137",
       "dockerfile": "tasks/adobe__react-spectrum-5692/environment/Dockerfile",
       "dockerfile_sha256": "d6fb31b6fc1e4a4385af8693397bb333f79be253cd087bac0ea85b31c2910088",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "99d073a7ab4f780adbf1c72e0138190a97915271"
     },
     "verifier": {
@@ -82,9 +87,10 @@
   "adobe__react-spectrum-5973": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f725cf77af336251dc8f59ae28622363dd5298d4af8026ab9bed4118ac94cf5e",
       "dockerfile": "tasks/adobe__react-spectrum-5973/environment/Dockerfile",
       "dockerfile_sha256": "c6753b15178050986477871b55fb5f158705edaa7245f6d7f644bbac90770058",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "34924436f5b76b44b8adbb0a4fdb64c1c15de99f"
     },
     "verifier": {
@@ -98,9 +104,10 @@
   "adobe__react-spectrum-7960": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:46eab1de335759c2c443f1f97ced8b90dfd4c2b54c17f6c81ba8cd4a9c39a53c",
       "dockerfile": "tasks/adobe__react-spectrum-7960/environment/Dockerfile",
       "dockerfile_sha256": "29c901ecac564f7569e27182380b459a7d86ac4badef9681ab01d2a41768f1d6",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "05346a6a6f16f2e853ef01bed9149381eebedf26"
     },
     "verifier": {
@@ -114,9 +121,10 @@
   "adobe__react-spectrum-7973": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:704ef1fd62c3c82a7ad97d88dd35b4d48b8dfa9e0f53188197b565bbf7d5141e",
       "dockerfile": "tasks/adobe__react-spectrum-7973/environment/Dockerfile",
       "dockerfile_sha256": "5d2b041b77e46faba3f8e4fdaa2914c918542e98cc593261597080a5d2015512",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b0118e99853f9785e930fbc3e01f47ce5c43ff79"
     },
     "verifier": {
@@ -130,9 +138,10 @@
   "adobe__react-spectrum-8198": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:c96fb3e57948aed20e76f5e20205a897d6c109b6da0c6c7d7269bf14930a6496",
       "dockerfile": "tasks/adobe__react-spectrum-8198/environment/Dockerfile",
       "dockerfile_sha256": "a6af56e8e17e9f9f4b443063fdf678d2e469a685d89d51a1bee54d0a6ad6f61b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "e2414021454df4847d0f211dd98b44607b976917"
     },
     "verifier": {
@@ -146,9 +155,10 @@
   "adobe__react-spectrum-8291": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:c320d9ad504640f70a261c6cbfebaed62a1cd32ccbbb7672c8093570c789316e",
       "dockerfile": "tasks/adobe__react-spectrum-8291/environment/Dockerfile",
       "dockerfile_sha256": "a60f72decfc1045421258c3d7cdc36a2e4c43eeaa32e3b25ed83a30b2c402f27",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "155e361c6e2910c0b087ccba7cc61541fb50b0a7"
     },
     "verifier": {
@@ -162,9 +172,10 @@
   "adobe__react-spectrum-8556": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:cc9de835ba9846a57a61717d19d4d0315e13c153126d6977f4b2c42f14ef6452",
       "dockerfile": "tasks/adobe__react-spectrum-8556/environment/Dockerfile",
       "dockerfile_sha256": "7478ea36fc6952f97921e4e930d2abe69c0de71737243ecef1621b099365e15b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "863ac427ea3332ae7cd99ccaf2ad1c92a03c6545"
     },
     "verifier": {
@@ -178,9 +189,10 @@
   "adobe__react-spectrum-8871": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:040bcf33ed18fb4c19df7780718fb2447bbb14d68c60ea4d2636508c6b748287",
       "dockerfile": "tasks/adobe__react-spectrum-8871/environment/Dockerfile",
       "dockerfile_sha256": "404fcbd801776d386a12dacc760bb9f547667d38943b7090b7e2fbe7e090d232",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "307b71c61074c33fae6e9eb79d3d29b9c83150a0"
     },
     "verifier": {
@@ -194,9 +206,10 @@
   "adobe__react-spectrum-9215": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f35e26e040950248ff782f7b447a84549a7ebe68e5521af071a12cbba8c669d0",
       "dockerfile": "tasks/adobe__react-spectrum-9215/environment/Dockerfile",
       "dockerfile_sha256": "3b3ef4c103b28dd891584292d423171f8df62b61ad243ba4c991bef4fb0699bc",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "4c91299dab6579252a9d21029b9ba35c9763ad07"
     },
     "verifier": {
@@ -210,9 +223,10 @@
   "adobe__react-spectrum-9427": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:94267f24337babcd2e4d6dd4b5cd15ba436df91d46ab9685f6c3de01b6ed647a",
       "dockerfile": "tasks/adobe__react-spectrum-9427/environment/Dockerfile",
       "dockerfile_sha256": "a146ebd09ccdefc893ffc1c67c58e5accbb7e2b28237bd98e684e1fc1ea1242b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "2ff5b8198b376084c1eb5ef08e0b14233934e899"
     },
     "verifier": {
@@ -226,9 +240,10 @@
   "adobe__react-spectrum-9460": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:188e5901987d0d73b5af49762b1b9f4226283558f2b16d9ae9643ca5dfde258e",
       "dockerfile": "tasks/adobe__react-spectrum-9460/environment/Dockerfile",
       "dockerfile_sha256": "27ed5e54558a2aeb2c54faa6c8a3ce74cb2aa4529321231bff422b88b0b8b9fa",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "6aee49af22267e1dfae14c7c2b3d39397a720e9a"
     },
     "verifier": {
@@ -242,9 +257,10 @@
   "adobe__react-spectrum-9748": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:5c487954defe4b5d95f8ef99ac1305213c84f67b29517ec87118814b84b55f8f",
       "dockerfile": "tasks/adobe__react-spectrum-9748/environment/Dockerfile",
       "dockerfile_sha256": "b9a92417d36c7486118302f1efa1ca25282112317beb815971d36951edd4f338",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "80ef0d833d85f3897cfbab2b00291bf85f42e46a"
     },
     "verifier": {
@@ -258,9 +274,10 @@
   "adobe__react-spectrum-9949": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f2076da18a995da2a2d115d02c677f35489a2c790040b6774581fc46de794232",
       "dockerfile": "tasks/adobe__react-spectrum-9949/environment/Dockerfile",
       "dockerfile_sha256": "961c3c4acd23d3974d2de6131e2d9cdfcca107c1d5cc0368b278efd9368f57d0",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "c67ecf2954dda1f520fe3c4a68f1c6bc47a597d8"
     },
     "verifier": {
@@ -274,9 +291,10 @@
   "angular__components-25077": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:8c14d693088d232e31aa8489560fe3585abd69f0347b8d65f3edb516cea34365",
       "dockerfile": "tasks/angular__components-25077/environment/Dockerfile",
       "dockerfile_sha256": "6c760f6d3c055b8d7700d32b4091ed5e5cf713d51fb1096e14fb81e90d6e89ae",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "8eab22fae4d49392ab095a03140d9a1b02c1fa1e"
     },
     "verifier": {
@@ -290,9 +308,10 @@
   "angular__components-32661": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:a7e8424f1a71fcbbe20057ded88530314096e2d0d3411c8f9c6b62410dc27ae2",
       "dockerfile": "tasks/angular__components-32661/environment/Dockerfile",
       "dockerfile_sha256": "f95ef2a92d6f2b890ef8c98f2d07adf4654428f4ec3b55130447b594884fe4dc",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "c71256dfdb981a628120d6bbafdc3001836dd9a8"
     },
     "verifier": {
@@ -306,9 +325,10 @@
   "ariakit__ariakit-1652": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f2e290e0eda7bbeca3094636c9cbfa75b628b87515aab678effdc9e696688280",
       "dockerfile": "tasks/ariakit__ariakit-1652/environment/Dockerfile",
       "dockerfile_sha256": "900c8931fa124c4194fb79ef8afa4bbdae07d16863eadf0c34b6ef1501801237",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b4d916339554f64967ff7c1154b171f319bef28d"
     },
     "verifier": {
@@ -322,9 +342,10 @@
   "ariakit__ariakit-2450": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:d2e005aac733b9408c3488eb4ad73fe7e885a2daee63f63d33b7ea4823fb18b8",
       "dockerfile": "tasks/ariakit__ariakit-2450/environment/Dockerfile",
       "dockerfile_sha256": "096d356b0bbe0b61ca393512d9de8bc9a75b9799c6d903004c7ba02a0b7ba2db",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "84ec907de4ebe841871cac2b9d2279f6446db606"
     },
     "verifier": {
@@ -338,9 +359,10 @@
   "ariakit__ariakit-2501": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:22481f43db03b8275edefaebb2fcbb08a6bff56b3959ad62f3d2dee03ed3fda0",
       "dockerfile": "tasks/ariakit__ariakit-2501/environment/Dockerfile",
       "dockerfile_sha256": "a5d5f5683a1e6a678aae1e428d1ec089e5e98e0e3b953511c216e39627ba644f",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "d2c01cdbe4c6f79ca60ec8698b972c9e583dbb59"
     },
     "verifier": {
@@ -354,9 +376,10 @@
   "ariakit__ariakit-4825": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:74cf9f02f09f4541d463ebb8aed4c260af0fa21346d139b0b0a5d2e4ccc4c2c7",
       "dockerfile": "tasks/ariakit__ariakit-4825/environment/Dockerfile",
       "dockerfile_sha256": "4d493c7b75d1f633b408f094f5012ca1e6a02dec109c749d0ef5ec8eb7b566ed",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b166c1a7fe8dc9eeca41af5fd420179df5bac493"
     },
     "verifier": {
@@ -370,9 +393,10 @@
   "ariakit__ariakit-6293": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7e4dd15ffb30b997b4790978e5c1ce4118d788a5cc51f9e6a337aca70aa09691",
       "dockerfile": "tasks/ariakit__ariakit-6293/environment/Dockerfile",
       "dockerfile_sha256": "e54ec667f7c802131859ef56a7d021b653b62a49df4546d106920d52950a6252",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "953dfa92d50a277578c0b0aad960dd612142b705"
     },
     "verifier": {
@@ -386,9 +410,10 @@
   "ariakit__ariakit-6297": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:71322b7f35e269a5a0c536bcb75b0e00fa0220b4abe6992e8be3ca8c93e2f4af",
       "dockerfile": "tasks/ariakit__ariakit-6297/environment/Dockerfile",
       "dockerfile_sha256": "e54ec667f7c802131859ef56a7d021b653b62a49df4546d106920d52950a6252",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "953dfa92d50a277578c0b0aad960dd612142b705"
     },
     "verifier": {
@@ -402,9 +427,10 @@
   "ariakit__ariakit-6310": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:628010c71c7a2e6a1208e6f3a9a1c9184899a9449187fdfb8897966f13a65f08",
       "dockerfile": "tasks/ariakit__ariakit-6310/environment/Dockerfile",
       "dockerfile_sha256": "aea29d5c2fa53b24bdd352f4687cb0a86f6ce0c55f952cf654a0f34ac9e7eb54",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "be8ee165b1ec6a197be0e4247a4359547f95b267"
     },
     "verifier": {
@@ -418,9 +444,10 @@
   "ariakit__ariakit-6344": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:3f8de09cdfd3590ed27983f42cbf042fc848833a1d7e82965af08479c93055ea",
       "dockerfile": "tasks/ariakit__ariakit-6344/environment/Dockerfile",
       "dockerfile_sha256": "173d6c24678c8f6c8a72e3c1782b38aac4dfc7867f36a124bc5363ef011e1f64",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "0cdb9864926a3835a6a456906f7e2c64fe4a5ae5"
     },
     "verifier": {
@@ -434,9 +461,10 @@
   "ariakit__ariakit-6346": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:663073b128536c1f19eecf1a5e94dbc008e980fa964fdb359501f8403d57d45d",
       "dockerfile": "tasks/ariakit__ariakit-6346/environment/Dockerfile",
       "dockerfile_sha256": "9b46c8211e0aa8530e75deb01ddb33d3c03400021919a0af6223d5d624ed7ddf",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "61dbfcd19ac9ed48ba0f05a5e94dfb6f4e27a888"
     },
     "verifier": {
@@ -450,9 +478,10 @@
   "ariakit__ariakit-6663": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7c4d030fb5c7a159ff7663876840284f6c66aa6ec090f5d386bf7bcd54a69011",
       "dockerfile": "tasks/ariakit__ariakit-6663/environment/Dockerfile",
       "dockerfile_sha256": "85a2990f1195a2d5ee42c16e54bf779c53344395a7093d3dfb50461ff84fa321",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1b7eb8ace9921b524ef5187052e744a261ebf163"
     },
     "verifier": {
@@ -466,9 +495,10 @@
   "carbon-design-system__carbon-17119": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:570daf76408a7384433fd59bc21e0f9f7727129dd53b30adc6fd9c4b2389a3d1",
       "dockerfile": "tasks/carbon-design-system__carbon-17119/environment/Dockerfile",
       "dockerfile_sha256": "42ea5526172cf22ee3c4aa3795387f7bc6df2b8729ec8bde3ea6e09f468883e8",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "10ecdd310a8eaf2e0e7bf21ec522d0c8ff3a6f6b"
     },
     "verifier": {
@@ -482,9 +512,10 @@
   "carbon-design-system__carbon-17903": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:eba3c9db90e790b39a7a71f9dc29e0e5bd4231f301729de86801708317d5d0bc",
       "dockerfile": "tasks/carbon-design-system__carbon-17903/environment/Dockerfile",
       "dockerfile_sha256": "bb70209fbc0e290098838ac177f00f2254c9c3fcf5d0344be12c31e68a47f459",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "ff57b2cbfb073c67981edbddeea8f66e9460e646"
     },
     "verifier": {
@@ -498,9 +529,10 @@
   "carbon-design-system__carbon-20349": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:4980f713a273e6be21884cf8bde8a5878f63fde9b4d2654f033b50a5f95f7fdc",
       "dockerfile": "tasks/carbon-design-system__carbon-20349/environment/Dockerfile",
       "dockerfile_sha256": "83169db1ae4b7f4a02f9a0349556f0290ee1ec085ef9024cc3b83bc4ea6579ff",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f7f4794017bd2fd915a6fda1572b28bb147b5e37"
     },
     "verifier": {
@@ -514,9 +546,10 @@
   "carbon-design-system__carbon-20771": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:e34fb9fded24c64a26e61b142fefa52cd9355a50f031cbc51fb13a75cc03a76c",
       "dockerfile": "tasks/carbon-design-system__carbon-20771/environment/Dockerfile",
       "dockerfile_sha256": "8e97b843fd7c5633b282e8a8fae43c35f470120add5e60a1805e98a7a9321e22",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "925b746d92d72f9c9cf3fa3434843d049d630680"
     },
     "verifier": {
@@ -530,9 +563,10 @@
   "carbon-design-system__carbon-21508": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7358007b29a878f3f06bae30dfcb35a6b0ec2f38f34b3949dcacaf29628c143f",
       "dockerfile": "tasks/carbon-design-system__carbon-21508/environment/Dockerfile",
       "dockerfile_sha256": "ef539cad57610349f31d6ba6df1a444de6054864d05471133efcdca01611de9d",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f5a7fd697b193da17d127d5726388b6ef2a5e449"
     },
     "verifier": {
@@ -546,9 +580,10 @@
   "carbon-design-system__carbon-21872": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:9061bb1352469073ee282c4ddac9e15ee8fcb70515db33ccd52a28ed72993960",
       "dockerfile": "tasks/carbon-design-system__carbon-21872/environment/Dockerfile",
       "dockerfile_sha256": "a080ac45fbcbadff695bd4e5701eac1499079f2fc47e8e7f49cbde8fe84d82fb",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f4aeceacca48b74cdd67bbd85f78e1da5459cda5"
     },
     "verifier": {
@@ -562,9 +597,10 @@
   "carbon-design-system__carbon-22016": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:2dc461910d652c026405f49394b4d96fbc669087e03caa42eccd91aa9c823a4a",
       "dockerfile": "tasks/carbon-design-system__carbon-22016/environment/Dockerfile",
       "dockerfile_sha256": "bb5ab7c1bc3f3de7d71430f151f84d76d2f300cd2e5f39fcc319749acb8394fa",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "e8153093a0673f7da2feb381eb6ab07074f47e2e"
     },
     "verifier": {
@@ -578,9 +614,10 @@
   "carbon-design-system__carbon-22320": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:abb8c879f051679b0ce5043361de4a1fd85401a413f13739658f814f0292ba5d",
       "dockerfile": "tasks/carbon-design-system__carbon-22320/environment/Dockerfile",
       "dockerfile_sha256": "eeb1bf89002e3ad4f488a7e6380e1f67a0e1560f931c2e4e4832a3039968efea",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "6d7540d5a22a0c70b3b81bac0733e5abab5e8376"
     },
     "verifier": {
@@ -594,9 +631,10 @@
   "chakra-ui__zag-3186": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:9b73cd88a33c976cfb2b99513ee6a93e3f8d86f4823e6e758eb6e709bb0cb403",
       "dockerfile": "tasks/chakra-ui__zag-3186/environment/Dockerfile",
       "dockerfile_sha256": "d54b92fab983fdaf246eab28e4eb610cb193e7e8701a8e07750e6bed0c5ec2e5",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "2e2526447a2ebd9e6e7bffd6ea1ff22c19a57586"
     },
     "verifier": {
@@ -610,9 +648,10 @@
   "element-plus__element-plus-19051": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:e3a7ee6d590b4e800e67579c19032dce2a45cd4ef38971fa378593a2abc28623",
       "dockerfile": "tasks/element-plus__element-plus-19051/environment/Dockerfile",
       "dockerfile_sha256": "64b7bbb5688e82fad27e86c2e049410c8fae26e7a18ffbe3a6506627578b2632",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "a4a6a1143235af4dba9bc88121f24e287757ef22"
     },
     "verifier": {
@@ -626,9 +665,10 @@
   "element-plus__element-plus-22878": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:27e4a657426ce637e5d7e150001d08c5329b77ead818a9ba4ea4e31f2e7889c1",
       "dockerfile": "tasks/element-plus__element-plus-22878/environment/Dockerfile",
       "dockerfile_sha256": "b13f5837d3d9c42a6cbe4e4c32d4a00373cd779f6147281951206780b8031756",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "a482ba1d720a95ab38d0530998bd1bb94b86dba5"
     },
     "verifier": {
@@ -642,9 +682,10 @@
   "element-plus__element-plus-24006": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:d43d39d00c2f3cf1b61f6c5f52a5f961d8e7c8a2063051002df6687b6e20985c",
       "dockerfile": "tasks/element-plus__element-plus-24006/environment/Dockerfile",
       "dockerfile_sha256": "fffb023765eba4f765e2209cde5747acdb5ac1e4dee3ff13848b547c36fdb184",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "87fb0ab045ca1ecd6c50ba305616ca9bf10bba64"
     },
     "verifier": {
@@ -658,9 +699,10 @@
   "element-plus__element-plus-24075": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:dc88f9962d75fe1187542aa068e4a28269ee3288e2449a7f66f3f907791529f7",
       "dockerfile": "tasks/element-plus__element-plus-24075/environment/Dockerfile",
       "dockerfile_sha256": "fd1023bff43eb225326f00edd30e1182357a723e34bf9734a77426248003864a",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "04f5bbc23b11dc09214596b5f014cee1db6f09a8"
     },
     "verifier": {
@@ -674,9 +716,10 @@
   "element-plus__element-plus-24564": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:5275813db095f1aec774ace19638be372f8e466d03c4d0dabd4962730cb31d68",
       "dockerfile": "tasks/element-plus__element-plus-24564/environment/Dockerfile",
       "dockerfile_sha256": "76490719e6054813bb099f14e02543a8e98e77badab523ab9d270e629f0455ce",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f2b994f72fb68f37d5d585e19f740b301e8eeeca"
     },
     "verifier": {
@@ -690,9 +733,10 @@
   "floating-ui__floating-ui-3207": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:c1ded978d0808cbfea6d7b913a1eb368a506ff0391be5e82aef736bdd43edae6",
       "dockerfile": "tasks/floating-ui__floating-ui-3207/environment/Dockerfile",
       "dockerfile_sha256": "7e91025b0a297ff53f1deddde06908e56cb680ae144a420c8468e8ef95fb27be",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "ba53ee87e2fb6d0addd99fa8d60b78b85660f847"
     },
     "verifier": {
@@ -706,9 +750,10 @@
   "heroui-inc__heroui-3276": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7d90679f505cdeb2fa3bbcbf104adb8604d472bcf04736316d25952bae0dba2c",
       "dockerfile": "tasks/heroui-inc__heroui-3276/environment/Dockerfile",
       "dockerfile_sha256": "325f4598bc392be77b957f4ae7b167b7b4cdd836109b34a1b2b92fc555ad52be",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "c5ab49afa4b34ff52a7dc95fcc1709f5e3fdaf0b"
     },
     "verifier": {
@@ -722,9 +767,10 @@
   "mantinedev__mantine-9046": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:121aabbb625d98af4af4e66b4b691c7d4aab3d9e634f20516a56e752e108b465",
       "dockerfile": "tasks/mantinedev__mantine-9046/environment/Dockerfile",
       "dockerfile_sha256": "9301c2ea69a5d35b3be3593ffb83fce25861a72497d9b48d4e68973e3192785c",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "2494b3eec8bddb3269d39dda0ea999bec1e3f98c"
     },
     "verifier": {
@@ -738,9 +784,10 @@
   "melt-ui__melt-ui-1084": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:bcb38217557fb10c6054227959af000cfbe015d60abebb6ac38a92c9c959806d",
       "dockerfile": "tasks/melt-ui__melt-ui-1084/environment/Dockerfile",
       "dockerfile_sha256": "8bcf84ada84b009dc08c7fd2e5b907b6967e7b278149249b62fa43264ab7ff51",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "e682f497894ddd528ea427f2eaaa9014a01934b6"
     },
     "verifier": {
@@ -754,9 +801,10 @@
   "melt-ui__melt-ui-945": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:1804a0934c9637b63ce4bfa396bbc6811479a593902337f32b19cc8d65c24844",
       "dockerfile": "tasks/melt-ui__melt-ui-945/environment/Dockerfile",
       "dockerfile_sha256": "24e1e04e5850adf0af64dac32b7482392a2e815cedf3b5052e53f024026f6b4d",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "bd6ba738da4c3427b2b3fc716ac7730aab8254fb"
     },
     "verifier": {
@@ -770,9 +818,10 @@
   "microsoft__fluentui-32260": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:ecb77310d22f1abd34e8874baad4d7cb6ce5783b57a2a375dc17f08237a8cccf",
       "dockerfile": "tasks/microsoft__fluentui-32260/environment/Dockerfile",
       "dockerfile_sha256": "5ed4721335a6c7b86f436b63bbbc1a38715686ffea9174e987251d5dc4c68936",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b5e427c24efd04fbd54dd4e43819ddc24be0ac16"
     },
     "verifier": {
@@ -786,9 +835,10 @@
   "motiondivision__motion-3028": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:b0e95249f4ccb2d95987d99af196f29898b341c271b5941805a5c04e12b07c82",
       "dockerfile": "tasks/motiondivision__motion-3028/environment/Dockerfile",
       "dockerfile_sha256": "c970ccff8df02e0d99a2b0ae14acb419625635e953fbf4be96d26188cd8f0ca9",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "947bc6b692d471cfca0320b163f0015527b0177f"
     },
     "verifier": {
@@ -802,9 +852,10 @@
   "motiondivision__motion-3232": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:eb81ab64837f68b913b2ae86fd2500c0a09f2aadabcfa31958565a298cb2a3db",
       "dockerfile": "tasks/motiondivision__motion-3232/environment/Dockerfile",
       "dockerfile_sha256": "01c9fac45385103d836f8266983f8218dd5edf2b92fa5ea4d61d446186b8736b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "fa398ade6d882d488e8db9b22e25aff71672b6a3"
     },
     "verifier": {
@@ -818,9 +869,10 @@
   "mui__base-ui-4471": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:b3327eda224017de9c19d602e484ae9c77871adb0bdc9545700231e04eb7fad0",
       "dockerfile": "tasks/mui__base-ui-4471/environment/Dockerfile",
       "dockerfile_sha256": "981ee151d0a38a917910ac1425c73bdae6b8197d9e08a48635f5d21fdb58b52a",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "4e5b1c21648df3bad0811615f2fc82b150c56a25"
     },
     "verifier": {
@@ -834,9 +886,10 @@
   "mui__base-ui-4547": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:2335512e89ab4101a7518d42001c78f6a25acddac0b9b1b959cf981f00d6dce8",
       "dockerfile": "tasks/mui__base-ui-4547/environment/Dockerfile",
       "dockerfile_sha256": "8425bc38211179b8d4ac797dcb3b0d679203c434f28ee476423d4a69f72da8f4",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1e718e9771aea4c4cecebb43731fc014b5bba71d"
     },
     "verifier": {
@@ -850,9 +903,10 @@
   "mui__base-ui-4553": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:06dbe7658153b028a6bbb8a0faf3dd4b98e272d133f044f0f02279295fe24083",
       "dockerfile": "tasks/mui__base-ui-4553/environment/Dockerfile",
       "dockerfile_sha256": "e2875c305e8bb068156d6ae67c0d3928f4823e9837f66563bc9eaf92d836d058",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "78f5bba616d1d2df883d8668309336644afd3dc5"
     },
     "verifier": {
@@ -866,9 +920,10 @@
   "mui__base-ui-4640": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:0de46c598df5fb1704f1b9e8b84a0f7662ec8b2e5232e19d9dfccbb8c69e2414",
       "dockerfile": "tasks/mui__base-ui-4640/environment/Dockerfile",
       "dockerfile_sha256": "09fe59bc6fe760bc090f041c0bc8e5e3f293f4a4e5a9484818ccd433afea47bd",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "84ac4b79743533f5bac9cadcffb7c36bfcb9a5b9"
     },
     "verifier": {
@@ -882,9 +937,10 @@
   "mui__base-ui-4663": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7e82a7197c0c9c87b0de20511e14aec9d9e55083c6ce1808d7e7603667c7edb9",
       "dockerfile": "tasks/mui__base-ui-4663/environment/Dockerfile",
       "dockerfile_sha256": "cab2e172ac4faba9fe209875123323b2fa6dc40ca95f2cb5f68fd189b60d7b03",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "ad68e8404b965354526e0b9bc63e6c748fa3a954"
     },
     "verifier": {
@@ -898,9 +954,10 @@
   "mui__base-ui-4947": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:c3f8638c67c8fda5987fd982d053ef832a843db39471683aa794593259ce96d1",
       "dockerfile": "tasks/mui__base-ui-4947/environment/Dockerfile",
       "dockerfile_sha256": "e68d8c6919d2f8d58c58b75b6735e3cd89ba261f4d8b443ee2b65bf3b0a9aceb",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "08e9ba68ab42b306d4fcc5d7ba998e7b936bc23c"
     },
     "verifier": {
@@ -914,9 +971,10 @@
   "mui__base-ui-5107": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:d3874ea00fcc4353b64be2b6eb6c7c31ced77b28d298d8604bcf320c373bda23",
       "dockerfile": "tasks/mui__base-ui-5107/environment/Dockerfile",
       "dockerfile_sha256": "81be83609ff7e94152c072dd6b2b86aa51fa26c1d992459696fc60429b826a75",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "51eb5c7dd54313226b1a28ab7d54388e1e1c941e"
     },
     "verifier": {
@@ -930,9 +988,10 @@
   "mui__base-ui-5175": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:10f30e0ec8bd8485bf57be16afdecb37f00f7fe622141989ac2cae6deb827b2b",
       "dockerfile": "tasks/mui__base-ui-5175/environment/Dockerfile",
       "dockerfile_sha256": "b3a977f4581786f6d6235215bd3493c17728c5784f5ce07b7d8a21e75d35d36c",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "d5a03c8f1ae4e91d1cb02c0ea34daf2f7c0ed21d"
     },
     "verifier": {
@@ -946,9 +1005,10 @@
   "mui__base-ui-5239": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:b8e198bed4087d05e66806ec288ebe05f85d7b11196ce1d4377197d403ae685a",
       "dockerfile": "tasks/mui__base-ui-5239/environment/Dockerfile",
       "dockerfile_sha256": "b75f9a3760287433295f7dd7c9c2e2fbfca3b0b0c811312a3053dbcab06bff4b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "eaf727ce9d4cdc520e8b1db1eb504c5dc0891eb9"
     },
     "verifier": {
@@ -962,9 +1022,10 @@
   "mui__material-ui-13962": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:968d9a0dee8720f827edc68a357e8e9e1d56b1b836a93f2da2cbe971517d8b4e",
       "dockerfile": "tasks/mui__material-ui-13962/environment/Dockerfile",
       "dockerfile_sha256": "987659c3b268254ad42c20a067e81220e383ac641f96899b33fa097d058fd191",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "7c29d28ac9ec1cbd5684069f949b00c95dd34fa4"
     },
     "verifier": {
@@ -978,9 +1039,10 @@
   "mui__material-ui-36838": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:932a8210caf5ecd80be78a2a20e8634cebd62921a5f339e27504de9827d1308f",
       "dockerfile": "tasks/mui__material-ui-36838/environment/Dockerfile",
       "dockerfile_sha256": "d09cad15279cd78b14e92cac9258612800449904fff28ad7aefdf6f5db547097",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "3cab2428c9ede4507c3040023aff31fd07eff76b"
     },
     "verifier": {
@@ -994,9 +1056,10 @@
   "mui__material-ui-40250": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:1dfe1a0b2a08c7ce3f5fbd25e4860aad1dc3490de31afe3751bb144674b85b90",
       "dockerfile": "tasks/mui__material-ui-40250/environment/Dockerfile",
       "dockerfile_sha256": "379a2e5950b141ebd1ff4cd78098812dcd27c96ed2c6bf97ae29fc95a3bb0198",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "2dc145f2d2bece8f30293137e276bdbdb4cda294"
     },
     "verifier": {
@@ -1010,9 +1073,10 @@
   "mui__material-ui-45301": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:47fd021b4d836b997319fd154ba793ccfec77589e6ab7b4e6ea0ee9115c3effc",
       "dockerfile": "tasks/mui__material-ui-45301/environment/Dockerfile",
       "dockerfile_sha256": "7f7138e11f672855ae32c3d802de809c5d2c6ca2b6ce6444709677a27c8897dd",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "a71da577d99d67680c6654e0ea2ebe20eed633a4"
     },
     "verifier": {
@@ -1026,9 +1090,10 @@
   "mui__material-ui-47203": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:186677ed4becd5f710aa5d4fbe3287e3166917b2bf2972ca509a104faee35752",
       "dockerfile": "tasks/mui__material-ui-47203/environment/Dockerfile",
       "dockerfile_sha256": "c3c42fb6562bdd2dc1cadc8259f68f1d0d4a2316c01ecf9a23bff553cec38abf",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "3b84cd251606c66148197ef54a869f99b6662ac8"
     },
     "verifier": {
@@ -1042,9 +1107,10 @@
   "ng-zorro__ng-zorro-antd-8865": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:63af2c3c27d1ea2c5ef7060b39953a9f560f8964e41351377d0e702aab6684c3",
       "dockerfile": "tasks/ng-zorro__ng-zorro-antd-8865/environment/Dockerfile",
       "dockerfile_sha256": "b960fea58eca53bf14f27619227201441abe5e6536ac70fc0d8985062078bc21",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "30c25f0201130ccb00c8d2ba2e709763d7bcfd6e"
     },
     "verifier": {
@@ -1058,9 +1124,10 @@
   "ni__nimble-2022": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:2a6d23ceb6bd5cc46b733ae39b22bf1d91c60b22743f1dd7a1655ff8a0730c5e",
       "dockerfile": "tasks/ni__nimble-2022/environment/Dockerfile",
       "dockerfile_sha256": "22d11cf0df3cd5317052f12bee821569b6610581d8a58a0dd398e331cf2c83e2",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "0ac9d81713bf9e91e1d89578cabdbc4db0b67009"
     },
     "verifier": {
@@ -1074,9 +1141,10 @@
   "patternfly__patternfly-react-11384": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:487bf046b58c358626b1e3d45c0cb5de6f52f0d302b67cc2a84e46a3a347627f",
       "dockerfile": "tasks/patternfly__patternfly-react-11384/environment/Dockerfile",
       "dockerfile_sha256": "e2e086e7f6a1419eb523049036ab21be892c1843a5f7fea279fee2ea2afe199e",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b9815886da3adc7a96bc2d48adacf86e8a752e61"
     },
     "verifier": {
@@ -1090,9 +1158,10 @@
   "primefaces__primereact-8382": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:0d3684b5354be3dfb5f8b72e2fb9c50f5982cbe052776b87bf5bf958dd279be0",
       "dockerfile": "tasks/primefaces__primereact-8382/environment/Dockerfile",
       "dockerfile_sha256": "2d8160875dd7cd7db4bfdb70fedfbd6e8352d389ec0a5be86b5791d8d455025a",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f237f286f2968b79f08c3b7450f74d2295bb8cdf"
     },
     "verifier": {
@@ -1106,9 +1175,10 @@
   "primefaces__primevue-8100": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:00498a079a15ccc891591d0dd583b9c3202ba3c819c0e8457957e75525b1372e",
       "dockerfile": "tasks/primefaces__primevue-8100/environment/Dockerfile",
       "dockerfile_sha256": "733a5d041312e34386f69f3579bc79c8184bfa96fa099a639fcb210d4d8fa3b5",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1a28898c88905869c44f0c9f9d39f19c5af4dc0b"
     },
     "verifier": {
@@ -1122,9 +1192,10 @@
   "radix-ui__primitives-1287": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:86d078bd1733ff209dab8c8d83f78ee76e800df7c43207621cd2729272f1d1d4",
       "dockerfile": "tasks/radix-ui__primitives-1287/environment/Dockerfile",
       "dockerfile_sha256": "c7bfab78716ed5019dae9d8463f21d5401e2f8514254f10c9d09831373f5fcf1",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "ddde23eaf8d143340f2bd61cc3212e29ba17bef9"
     },
     "verifier": {
@@ -1138,9 +1209,10 @@
   "radix-ui__primitives-3232": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:cdd68ef19d2d60c96299df1c686b4a045386e429caed4f38b4e9c297e928db1e",
       "dockerfile": "tasks/radix-ui__primitives-3232/environment/Dockerfile",
       "dockerfile_sha256": "10a42dc44223484d0dc2f177006a3b289d61e5b6118d56bbce29341dfc3ba11e",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1fa9b449bec168233b8cd7ab2ff2ddebebc454e5"
     },
     "verifier": {
@@ -1154,9 +1226,10 @@
   "radix-ui__primitives-3971": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:25b7001bec405a16035f441e7d8b04d43717787d991c67fd7384741d58718915",
       "dockerfile": "tasks/radix-ui__primitives-3971/environment/Dockerfile",
       "dockerfile_sha256": "49e41c06a486048d9e6eaa33beaadb797fd95163a341acf1d58e193cbc7d283a",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "73f489df31458a3c8ab6cc3789da54b21a63387e"
     },
     "verifier": {
@@ -1170,9 +1243,10 @@
   "radix-ui__primitives-4014": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:311b4d066fe776c8bfac7cf8091974bc26bac84cda9cc39a386a9d4da2de6d39",
       "dockerfile": "tasks/radix-ui__primitives-4014/environment/Dockerfile",
       "dockerfile_sha256": "656bf66842b599d0074452974c2fb9418c9aff7e4faa946353566dd9ea355071",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "52682b33d149c58b2d3d2cd851c9b778eabc4dd6"
     },
     "verifier": {
@@ -1186,9 +1260,10 @@
   "react-bootstrap__react-bootstrap-6514": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7012bbf95bc0d4cc75310b1ee8828352ccf1da0f4dd571a0cfa9cd37e63dc3ff",
       "dockerfile": "tasks/react-bootstrap__react-bootstrap-6514/environment/Dockerfile",
       "dockerfile_sha256": "4c25a253987bd2fbc9298347689fa4635cb097fb44b8499cadaffef8ff161522",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "847f04a613f523161f558e5fd2d406d9381cee9a"
     },
     "verifier": {
@@ -1202,9 +1277,10 @@
   "sage__carbon-6841": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:311efd3743008e11eadc3f24fcf99adbb32944afe6c2cb911f8b057ff39c227c",
       "dockerfile": "tasks/sage__carbon-6841/environment/Dockerfile",
       "dockerfile_sha256": "5dde4bc10c7b5cb204c13c48ed042cc5de2b27688d48607c0b2b83f5b5775769",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b03cee20bf9aa04a9f70ec2f7a1dc7251fa8938a"
     },
     "verifier": {
@@ -1218,9 +1294,10 @@
   "shoelace-style__webawesome-2673": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:e7fec6dda08a76f2a8a260ca8b8779ac481912949e548ed14573cb76d958818d",
       "dockerfile": "tasks/shoelace-style__webawesome-2673/environment/Dockerfile",
       "dockerfile_sha256": "7c8c91f153c1a3900e1dc0bc9486be1944b594507a92d3361b2ddaedb7e9220e",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b2f63906a701c4463f66c6ef557eb0a06fb0f36c"
     },
     "verifier": {
@@ -1234,9 +1311,10 @@
   "shopify__polaris-react-3856": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:8e51618a7e4350ad130e01b4cca5a9156b22de0805f7fd3bf38793012a96023f",
       "dockerfile": "tasks/shopify__polaris-react-3856/environment/Dockerfile",
       "dockerfile_sha256": "7c2035613be72c30562bd755e54226b5db713a01219659329a82ba172559034e",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "7434e521de2833c38dd418726606351bad57d599"
     },
     "verifier": {
@@ -1250,9 +1328,10 @@
   "shopify__polaris-react-7097": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:5d50fd021d898ba22054c7681bde862ab69edef9708308ec5cfd9f248468c662",
       "dockerfile": "tasks/shopify__polaris-react-7097/environment/Dockerfile",
       "dockerfile_sha256": "6d653433c5653a2212ee6701515ac5e99e9bd1499c1af50170b8e2094910758a",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "8e16d15d1249591e9e854ae294ec8ce8ab3e3594"
     },
     "verifier": {
@@ -1266,9 +1345,10 @@
   "sl-design-system__components-3150": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:c044c26a25a58a8354e1c6d0b674b60892165d6d13d31b53b0416d3f4aed2ce5",
       "dockerfile": "tasks/sl-design-system__components-3150/environment/Dockerfile",
       "dockerfile_sha256": "525697f9236b4f4f49a7142e4b489d1473441f45f005f09e758584aa03420960",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "946eda3c933c3fe90c460f0645d90cd45e5738b4"
     },
     "verifier": {
@@ -1282,9 +1362,10 @@
   "tailwindlabs__headlessui-3749": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:fae2b36b52949101c5cd162aae2d7e6112e35c00386d41706a020906375b31ec",
       "dockerfile": "tasks/tailwindlabs__headlessui-3749/environment/Dockerfile",
       "dockerfile_sha256": "7f5b500367f249f76108678915446cf8be72c8a02af8a9c843d4402536d9b447",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "a12f9f245f7a7a3baca1c52e25fd05642a0e11e8"
     },
     "verifier": {
@@ -1298,9 +1379,10 @@
   "unovue__reka-ui-1618": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:1e8cd3bae314f4507de54c64bab8f9248c24883a450688bdbf43b190fc56b727",
       "dockerfile": "tasks/unovue__reka-ui-1618/environment/Dockerfile",
       "dockerfile_sha256": "d42a95e2f324255f7db902d4ef350e234d21b08b92143b861f7d42ef595b719c",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "47b3dfadd12590d737b4f68736a314e6133cd49e"
     },
     "verifier": {
@@ -1314,9 +1396,10 @@
   "unovue__reka-ui-2259": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:ff6a98aa8d8ebc74805421c69096839d091225aa4be5aa8cd64bb2da3dce4068",
       "dockerfile": "tasks/unovue__reka-ui-2259/environment/Dockerfile",
       "dockerfile_sha256": "f56af0d1659b07536c178e7547cdea511cd2308b173c0d161322de4d061270de",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1c36b3c1845242b6a395be026fdfbf78b193f4cd"
     },
     "verifier": {
@@ -1330,9 +1413,10 @@
   "unovue__reka-ui-2261": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:989d0f4be09a390dc711ec6d636334a0ead2cfc813741f8ecb1a2fcc9e773d9b",
       "dockerfile": "tasks/unovue__reka-ui-2261/environment/Dockerfile",
       "dockerfile_sha256": "c42397554e1c9095c1f8bc0e256f26a07411857d596ecc5e5ab49af32e9fc707",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "f69fe293675a6f71f4663a734891e1b2952722f3"
     },
     "verifier": {
@@ -1346,9 +1430,10 @@
   "unovue__reka-ui-2296": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:d3993c6aaea0f9187dcbf89b2986cd68e6673672a31c19010e800f6a6a0ee503",
       "dockerfile": "tasks/unovue__reka-ui-2296/environment/Dockerfile",
       "dockerfile_sha256": "f733d53bd45bd6fcda55302b3abe9dbd4f1847df525c65fabc6f020b5fe19729",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "178e6cdd787858552a3f9700dc2ba8ee9b9201e5"
     },
     "verifier": {
@@ -1362,9 +1447,10 @@
   "unovue__reka-ui-2375": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:7f43215b78922cd14c753ddda3de491a5769d90955991b933f418949c1feaf36",
       "dockerfile": "tasks/unovue__reka-ui-2375/environment/Dockerfile",
       "dockerfile_sha256": "1ffb9af381fb816976da66c5e852ce52b890c956b898e17213f710c17116b96c",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "b6e346b975fe7c8c72fe6ff3b59001417507eef8"
     },
     "verifier": {
@@ -1378,9 +1464,10 @@
   "unovue__reka-ui-2383": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:1074e437f18c720c4158f079116b0807b9f6bb9b1c39641f030acc1c05e19fcd",
       "dockerfile": "tasks/unovue__reka-ui-2383/environment/Dockerfile",
       "dockerfile_sha256": "404cb924293b232ed1c840b3bfe3de32d1a999c604ccde0169b6c70fa5cd0a3d",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "edb0789c60fe08a7632664acc7f9a702a1aae4f5"
     },
     "verifier": {
@@ -1394,9 +1481,10 @@
   "unovue__reka-ui-2463": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f41314b44e4497228fb4926a6ff65b8fa746f02c39ba2cad2ba2180f91486c3e",
       "dockerfile": "tasks/unovue__reka-ui-2463/environment/Dockerfile",
       "dockerfile_sha256": "1ba9f0dc73d720ca82084a33f2576ce3623aa9ce3a61da90bfc73d72a8242970",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "84b044f3cf1f87a282952f9ed31967b89cd6776f"
     },
     "verifier": {
@@ -1410,9 +1498,10 @@
   "unovue__reka-ui-2474": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:466dd215c8e5eda16cbd0c1f9d1e33c354bf80c4a2d39dbc763b69fbef448030",
       "dockerfile": "tasks/unovue__reka-ui-2474/environment/Dockerfile",
       "dockerfile_sha256": "71ff9f129712a4effbe762e1ef1459704278522df99ecf91b49d1ec65472ad83",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "16abe8e19a8078d3a194bd7a01a161a9e7bc3fc0"
     },
     "verifier": {
@@ -1426,9 +1515,10 @@
   "unovue__reka-ui-2483": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:5a6a40eac5102c5852fdef59060243a89cab8090247a0a20452897eb2aaee65f",
       "dockerfile": "tasks/unovue__reka-ui-2483/environment/Dockerfile",
       "dockerfile_sha256": "37df7c6181fa0aec3c8d1cc92cc401e5e7ea99dae19ab59a4cf4eecf47b69fb6",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "dcad3850135534fa3ab9fe4a4fc1244ddbd1896a"
     },
     "verifier": {
@@ -1442,9 +1532,10 @@
   "unovue__reka-ui-2505": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f481827ad5fc7e9d1f3ba3c2fb692fe627c067af381a9affcad9f07f2e3b1e29",
       "dockerfile": "tasks/unovue__reka-ui-2505/environment/Dockerfile",
       "dockerfile_sha256": "0c7b860ab2e22308829d3e123d6a1aa52e0aa810e1a789374d1ca10dc8d1aa94",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "883bb71d5c1928711ed2cd652dc093155d5260a8"
     },
     "verifier": {
@@ -1458,9 +1549,10 @@
   "unovue__reka-ui-2506": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:803070b38caddd3fa42f055eca346d2226c9a08579ce23d917dbbe45624b4417",
       "dockerfile": "tasks/unovue__reka-ui-2506/environment/Dockerfile",
       "dockerfile_sha256": "54bfa4d2edce5b0437a4a62a42bcbfd4a0474765b60f7c4b6c2c5d2e94f1e725",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "49d1d32b0bfb82453632d0ca72f526a60efccaa9"
     },
     "verifier": {
@@ -1474,9 +1566,10 @@
   "unovue__reka-ui-2540": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:2f533d1704b25e5e08ee5400dbae8e9cc629e4f51e9ae2737122b4e264000f5e",
       "dockerfile": "tasks/unovue__reka-ui-2540/environment/Dockerfile",
       "dockerfile_sha256": "f56af0d1659b07536c178e7547cdea511cd2308b173c0d161322de4d061270de",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1c36b3c1845242b6a395be026fdfbf78b193f4cd"
     },
     "verifier": {
@@ -1490,9 +1583,10 @@
   "unovue__reka-ui-2567": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:1e155b40eee44cf8547f8aefa679fd9e36df31d5c6acc859033ae62b15b5b53b",
       "dockerfile": "tasks/unovue__reka-ui-2567/environment/Dockerfile",
       "dockerfile_sha256": "e61bd1e48f4fbc866342df00589a959aae776717ba80e500df2e01eb07b9b50b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "1eb104fd1907e96294aa3d3b3d6bcf7d49762200"
     },
     "verifier": {
@@ -1506,9 +1600,10 @@
   "unovue__reka-ui-2580": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:9296a8dee9c8341ae93de401388ac56acc5190ddd28acdfd35473056d31d1cc0",
       "dockerfile": "tasks/unovue__reka-ui-2580/environment/Dockerfile",
       "dockerfile_sha256": "85a9fb7f272cb04b792937cad3612823226e20fb001e86d71f37f2d1efdcba5b",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "56f04ba1ffc3a1717d51eec1a4b9aafc374e8091"
     },
     "verifier": {
@@ -1522,9 +1617,10 @@
   "unovue__reka-ui-2599": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:975b7d63a934fd5a284c768a0ce045b55aa583f74f33164c4f39d5509841b062",
       "dockerfile": "tasks/unovue__reka-ui-2599/environment/Dockerfile",
       "dockerfile_sha256": "9698221d0ca06bb28c9055b2b13f09fb334bbca8ea5cddbcb6d3de8dda123b40",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "edbeb9348dba6eb7e9af208953f6c6a9e502fa9b"
     },
     "verifier": {
@@ -1538,9 +1634,10 @@
   "unovue__reka-ui-2644": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:a197f252db1347a2b481548ce147f3928ff3f12625a4d1662bba3d806c4f69fd",
       "dockerfile": "tasks/unovue__reka-ui-2644/environment/Dockerfile",
       "dockerfile_sha256": "db23b9914eeb554c9244a8087b7a65de58090f163d61d8b11d77ae8d6841767d",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "333707d0a2d68a1554c4cf4d96e41ffe30f1a070"
     },
     "verifier": {
@@ -1554,9 +1651,10 @@
   "unovue__reka-ui-2660": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:bb61b3cc2bb8a6bd29c08b656bc826e53a60a54bac7621ef133c1b886ae04931",
       "dockerfile": "tasks/unovue__reka-ui-2660/environment/Dockerfile",
       "dockerfile_sha256": "acecd050d6a17787923ab6d218cc58d7d65516bf5bdf5120bca4ea36a4d24013",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "d3df6924e3892d6ebded7000efdaf3fce1f8f7ae"
     },
     "verifier": {
@@ -1570,9 +1668,10 @@
   "unovue__reka-ui-2674": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:a50400012ca7d674b1f130ac7a420370d7ad5d4b7a5e8e104ae8c8ba1c31213d",
       "dockerfile": "tasks/unovue__reka-ui-2674/environment/Dockerfile",
       "dockerfile_sha256": "1cd5c341189031ac941c219851b556b92623546f410be582cafebfe09104686d",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "091d6502cbcea41e5820114ae0118fa23498c3b8"
     },
     "verifier": {
@@ -1586,9 +1685,10 @@
   "unovue__reka-ui-2677": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:f0f416de14a1c2eac34178a4cbe9c594e405c754a3ec77ca422797514acb4cc4",
       "dockerfile": "tasks/unovue__reka-ui-2677/environment/Dockerfile",
       "dockerfile_sha256": "1cd5c341189031ac941c219851b556b92623546f410be582cafebfe09104686d",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "091d6502cbcea41e5820114ae0118fa23498c3b8"
     },
     "verifier": {
@@ -1602,9 +1702,10 @@
   "unovue__reka-ui-2749": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:c8d6d81c03dac2d09384e118c0e66739b7ca68881c1fba0ecb0a3b7adc99c1eb",
       "dockerfile": "tasks/unovue__reka-ui-2749/environment/Dockerfile",
       "dockerfile_sha256": "995c964f296641ea593473f7a7bbc6bab97002af589eacbbf9ebc51e3f9fb088",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "c215ca6cf92fb0fbebe5821b5ad3597071d4c49f"
     },
     "verifier": {
@@ -1618,9 +1719,10 @@
   "vuetifyjs__vuetify-11989": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:39e7c61ddc96e5e838dc3384819a5ec231f5bf2ecbc8644975193253d0ee4b88",
       "dockerfile": "tasks/vuetifyjs__vuetify-11989/environment/Dockerfile",
       "dockerfile_sha256": "ba64973ea64959d29b7d521cce8a9e551121022e2bf9206812ebc001bf63d815",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "7c8b0b4076ec1042c1892cc49f0adc4ce1159472"
     },
     "verifier": {
@@ -1634,9 +1736,10 @@
   "vuetifyjs__vuetify-22850": {
     "agent": {
       "build_verified": false,
+      "docker_image": "docker.io/ltao615/swe-bench-interact@sha256:ae18db3351972fcf02b85c187ac489e4ab4bdd737bf1c8002f137a297b28f4fa",
       "dockerfile": "tasks/vuetifyjs__vuetify-22850/environment/Dockerfile",
       "dockerfile_sha256": "f04abce92b5d235897e88fbfd395f0e5dbc200f7585e4262eba5bf6a028c814a",
-      "mode": "source",
+      "mode": "prebuilt",
       "source_commit": "d8b16d4f793a813baabdceaf6171750d940bdf06"
     },
     "verifier": {

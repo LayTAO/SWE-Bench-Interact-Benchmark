@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/melt-ui__melt-ui-1084"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Dialog] Focus trap breaks when closeOnOutsideClick is false and clicking outside content"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:bcb38217557fb10c6054227959af000cfbe015d60abebb6ac38a92c9c959806d"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

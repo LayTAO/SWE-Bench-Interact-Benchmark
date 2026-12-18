@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/mui__material-ui-13962"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Modal manager crashes while switching between popovers"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:968d9a0dee8720f827edc68a357e8e9e1d56b1b836a93f2da2cbe971517d8b4e"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

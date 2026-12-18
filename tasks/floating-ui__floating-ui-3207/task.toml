@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/floating-ui__floating-ui-3207"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Chrome blocked aria-hidden error when using virtualItemRef"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:c1ded978d0808cbfea6d7b913a1eb368a506ff0391be5e82aef736bdd43edae6"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

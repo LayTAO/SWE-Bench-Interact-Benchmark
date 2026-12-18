@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/shoelace-style__webawesome-2673"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "wa-tree: Enter/Space throws when focus is inside a tree item"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:e7fec6dda08a76f2a8a260ca8b8779ac481912949e548ed14573cb76d958818d"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

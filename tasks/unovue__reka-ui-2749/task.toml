@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2749"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: Regression Bug #2335, Combobox inside dialog cannot be focued"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:c8d6d81c03dac2d09384e118c0e66739b7ca68881c1fba0ecb0a3b7adc99c1eb"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

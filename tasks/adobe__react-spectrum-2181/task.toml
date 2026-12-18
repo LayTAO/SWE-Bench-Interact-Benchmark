@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-2181"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "ComboBox - Clicking outside the menu is selecting an item in the menu"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:399acd37700a06c56b9907af64efede3a2eae43363a1e82c525a7575a19cedd5"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

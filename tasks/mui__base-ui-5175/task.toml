@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/mui__base-ui-5175"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[checkbox] onClick stopPropagation does not work inside Checkbox"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:10f30e0ec8bd8485bf57be16afdecb37f00f7fe622141989ac2cae6deb827b2b"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

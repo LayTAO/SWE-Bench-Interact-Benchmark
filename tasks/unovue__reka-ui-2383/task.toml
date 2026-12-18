@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2383"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "点击顶级导航链接未关闭子菜单"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:1074e437f18c720c4158f079116b0807b9f6bb9b1c39641f030acc1c05e19fcd"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

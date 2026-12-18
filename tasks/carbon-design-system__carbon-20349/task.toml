@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/carbon-design-system__carbon-20349"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: Menu overlay positioning issue - content appears behind other elements"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:4980f713a273e6be21884cf8bde8a5878f63fde9b4d2654f033b50a5f95f7fdc"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

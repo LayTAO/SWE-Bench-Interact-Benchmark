@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/shopify__polaris-react-3856"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Popover - closing with esc key should return focus back to the activator"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:8e51618a7e4350ad130e01b4cca5a9156b22de0805f7fd3bf38793012a96023f"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2660"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: select element won't open inside <Dialog> on reka-ui 2.9.8"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:bb61b3cc2bb8a6bd29c08b656bc826e53a60a54bac7621ef133c1b886ae04931"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

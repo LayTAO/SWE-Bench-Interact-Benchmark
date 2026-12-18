@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/motiondivision__motion-3028"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[BUG] Layout animations: bouncing occurs when duration is set, and the child size changes"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:b0e95249f4ccb2d95987d99af196f29898b341c271b5941805a5c04e12b07c82"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

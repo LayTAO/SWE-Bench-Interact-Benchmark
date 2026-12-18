@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-10092"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "FileTrigger inside DropZone causes scrollable ancestor to jump on click"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:a310716e171d40f0f361eeeaf61cfc955db68f237a832fe64c7861ea4da1744b"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

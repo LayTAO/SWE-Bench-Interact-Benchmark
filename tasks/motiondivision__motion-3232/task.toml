@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/motiondivision__motion-3232"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[BUG] CSS calc() with division transitions incorrectly to zero"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:eb81ab64837f68b913b2ae86fd2500c0a09f2aadabcfa31958565a298cb2a3db"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

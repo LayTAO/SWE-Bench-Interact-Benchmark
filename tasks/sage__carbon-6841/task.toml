@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/sage__carbon-6841"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Disparity between Multi-select and Simple-select hit box"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:311efd3743008e11eadc3f24fcf99adbb32944afe6c2cb911f8b057ff39c227c"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

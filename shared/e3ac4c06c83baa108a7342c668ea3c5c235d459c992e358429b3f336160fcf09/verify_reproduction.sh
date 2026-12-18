@@ -33,6 +33,10 @@ export REPRO_EVIDENCE_DIR="$EVIDENCE_DIR" REPRO_VARIANT="$MODE"
 [[ -d "$RUNTIME_APP/node_modules/@playwright/test" ]] || {
   echo 'Frozen browser dependencies are missing; refusing a network install' >&2; exit 1;
 }
+# Give Vite's nested dependency optimizer the same source dependency root used
+# by candidate-workspace.mjs, without replacing the frozen app dependencies.
+[[ ! -e "$RUNTIME_APP/node_modules/repro-candidate-workspace" && ! -L "$RUNTIME_APP/node_modules/repro-candidate-workspace" ]]
+ln -s "$SUBJECT_DIR" "$RUNTIME_APP/node_modules/repro-candidate-workspace"
 SUBJECT_ARTIFACT_SHA256="$(node "$RUNTIME_APP/candidate-workspace.mjs" "$SUBJECT_DIR" "$EVIDENCE_DIR")"
 export SUBJECT_ARTIFACT_SHA256
 cd "$RUNTIME_APP"

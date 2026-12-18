@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-7973"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "FocusScope breaks when transitionend is never called"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:704ef1fd62c3c82a7ad97d88dd35b4d48b8dfa9e0f53188197b565bbf7d5141e"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

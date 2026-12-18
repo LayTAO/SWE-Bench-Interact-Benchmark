@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ng-zorro__ng-zorro-antd-8865"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Cascader cannot automatically fold the children menu when unselected"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:63af2c3c27d1ea2c5ef7060b39953a9f560f8964e41351377d0e702aab6684c3"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

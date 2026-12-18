@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-8198"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Autocomplete input focus is inconsistent"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:c96fb3e57948aed20e76f5e20205a897d6c109b6da0c6c7d7269bf14930a6496"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

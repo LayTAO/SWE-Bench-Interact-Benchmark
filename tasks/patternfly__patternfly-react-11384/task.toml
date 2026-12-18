@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/patternfly__patternfly-react-11384"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "truncated content cannot be focused via keyboard"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:487bf046b58c358626b1e3d45c0cb5de6f52f0d302b67cc2a84e46a3a347627f"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

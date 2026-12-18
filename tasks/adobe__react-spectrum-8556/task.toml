@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-8556"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "TooltipTrigger must preserve child tab-order properties"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:cc9de835ba9846a57a61717d19d4d0315e13c153126d6977f4b2c42f14ef6452"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

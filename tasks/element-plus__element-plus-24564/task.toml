@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/element-plus__element-plus-24564"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Table filtered-value does not stay synchronized in single-select filtering"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:5275813db095f1aec774ace19638be372f8e466d03c4d0dabd4962730cb31d68"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

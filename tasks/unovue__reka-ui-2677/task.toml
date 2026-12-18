@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2677"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: DialogContentModal overrides disableOutsidePointerEvents"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:f0f416de14a1c2eac34178a4cbe9c594e405c754a3ec77ca422797514acb4cc4"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/element-plus__element-plus-22878"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Component] [time-picker] [TimePicker] Visual state becomes inconsistent with data model after keyboard modification"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:27e4a657426ce637e5d7e150001d08c5329b77ead818a9ba4ea4e31f2e7889c1"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

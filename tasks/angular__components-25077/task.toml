@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/angular__components-25077"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "bug(VIRTUAL-SCROLL): In append only mode, when scrolling fast, list is jumping to start"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:8c14d693088d232e31aa8489560fe3585abd69f0347b8d65f3edb516cea34365"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

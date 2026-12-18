@@ -25,9 +25,10 @@ same fixed interaction checks and developer tests.
 
 ![InteractBench task construction and repair evaluation](main.png)
 
-This repository distributes source-build tasks: users build the Agent and
-Verifier environments locally from the supplied Dockerfiles. Maintainer-built
-task images are not required.
+Each of the 103 tasks pins a Linux x86-64 Agent image with browser reproduction
+tools. Harbor uses the Docker Hub digest in `[environment].docker_image` in
+each `task.toml` and builds the separate Verifier from source. See
+[builds.json](builds.json) for the image and build recipe for each task.
 
 <details>
 <summary><strong>Example: a dropdown that closes while scrolling</strong></summary>
@@ -44,7 +45,7 @@ actually occurred.
 ## Quick Start
 
 **Requirements:** Python 3.12, Git, Harbor 0.22.0, and Docker with Compose,
-BuildKit, and Linux x86-64 container support. Source repositories, public base
+BuildKit, and Linux x86-64 container support. Docker Hub, source repositories, public base
 images, package registries, and browser downloads must be reachable during
 preparation and image construction.
 
@@ -93,9 +94,14 @@ harbor run --config ../interactbench-single/job.json
 python runtime/summarize.py ../interactbench-runs/interactbench-single
 ```
 
-Harbor builds the two images locally and runs the task. Subsequent builds can
-reuse Docker's build cache. Task-specific resource limits and timeouts are in
-`task.toml`; builds also require host memory and disk space.
+Keep `environment.force_build` set to `false` in the job to use the pinned
+Agent image. Harbor pulls it as needed and builds the Verifier locally.
+Task-specific resource limits and timeouts are in `task.toml`.
+
+For a source-only run, set `environment.force_build` to `true`. This builds
+both Dockerfiles locally. The fallback Agent recipe predates the browser
+tooling and produces a different environment. Use the pinned image to
+reproduce the browser-enabled setup.
 
 ### Run all 103 tasks
 
@@ -125,8 +131,8 @@ build, and runs two complementary kinds of checks:
 ## Results
 
 The accompanying paper reports the following results on **103 tasks per
-configuration**. These describe the paper's experiments, not an end-to-end
-validation of the newly published source-build release. Cost is the paper's
+configuration**. These results describe the paper's experiments. End-to-end
+validation of this release is pending. Cost is the paper's
 reported mean model-call cost per task in USD.
 
 | Agent | Model | Resolved | Resolved (%) | Avg. Cost (USD) |

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/carbon-design-system__carbon-20771"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: 点击外部时Dropdown选中项"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:e34fb9fded24c64a26e61b142fefa52cd9355a50f031cbc51fb13a75cc03a76c"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

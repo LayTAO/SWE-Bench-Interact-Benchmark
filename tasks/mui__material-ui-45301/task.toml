@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/mui__material-ui-45301"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Select] Pointer Cancellation (WCAG 2.5.2) failure"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:47fd021b4d836b997319fd154ba793ccfec77589e6ab7b4e6ea0ee9115c3effc"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

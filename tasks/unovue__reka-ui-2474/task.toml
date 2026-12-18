@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2474"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: Popover doesn't react to trigger child changing when using as-child"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:466dd215c8e5eda16cbd0c1f9d1e33c354bf80c4a2d39dbc763b69fbef448030"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

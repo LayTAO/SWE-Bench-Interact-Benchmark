@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-5102"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "DateField Enter must preserve the focused segment"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:445959428bd4822d49d642e46e1a0f041091fd2200e29b050356af9b5126113f"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

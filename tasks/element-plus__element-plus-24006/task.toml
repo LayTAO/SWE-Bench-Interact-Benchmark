@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/element-plus__element-plus-24006"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "DateTimePicker corrupts the start date during intermediate end-date input"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:d43d39d00c2f3cf1b61f6c5f52a5f961d8e7c8a2063051002df6687b6e20985c"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

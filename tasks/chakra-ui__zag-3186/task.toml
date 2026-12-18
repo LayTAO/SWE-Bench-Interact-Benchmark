@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/chakra-ui__zag-3186"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "date-picker blur validation skips range normalization"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:9b73cd88a33c976cfb2b99513ee6a93e3f8d86f4823e6e758eb6e709bb0cb403"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

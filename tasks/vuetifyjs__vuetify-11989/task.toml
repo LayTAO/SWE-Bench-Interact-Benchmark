@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/vuetifyjs__vuetify-11989"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug Report] VAutocomplete focus is working half the time"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:39e7c61ddc96e5e838dc3384819a5ec231f5bf2ecbc8644975193253d0ee4b88"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

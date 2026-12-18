@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2599"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: <DatePickerRoot> overwrites time with the previously selected value"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:975b7d63a934fd5a284c768a0ce045b55aa583f74f33164c4f39d5509841b062"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

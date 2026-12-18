@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/shopify__polaris-react-7097"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Popover] unintentionally closes parent overlays when `onClick` event propogates"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:5d50fd021d898ba22054c7681bde862ab69edef9708308ec5cfd9f248468c662"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

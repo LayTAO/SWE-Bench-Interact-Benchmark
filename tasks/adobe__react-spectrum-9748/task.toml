@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-9748"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "ColorPicker's color field doesn't commit its value if the popover is dismissed via outside click"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:5c487954defe4b5d95f8ef99ac1305213c84f67b29517ec87118814b84b55f8f"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

@@ -11,8 +11,8 @@
   },
   "canonical_repro/app/src/main.tsx": {
     "mode": 420,
-    "sha256": "a2ea74948e22a977a42a16eb2ecf685ded163036a6aa2beb4db1d80bb0618485",
-    "source": "shared/a2ea74948e22a977a42a16eb2ecf685ded163036a6aa2beb4db1d80bb0618485/main.tsx"
+    "sha256": "63ba4759185b56d95053269f08bd967edc3267a527c2871944cfc17aea875a24",
+    "source": "shared/63ba4759185b56d95053269f08bd967edc3267a527c2871944cfc17aea875a24/main.tsx"
   },
   "canonical_repro/app/tsconfig.json": {
     "mode": 420,
@@ -21,13 +21,13 @@
   },
   "canonical_repro/app/vite.config.ts": {
     "mode": 420,
-    "sha256": "2d99e2f4410d17f3f03c22ab5b498dde9ec9155b9b1b49b7c747a6a23646e12a",
-    "source": "shared/2d99e2f4410d17f3f03c22ab5b498dde9ec9155b9b1b49b7c747a6a23646e12a/vite.config.ts"
+    "sha256": "a96b6651cf3a0dd5cef9382c861c548ec7230719171c5f85aee172f302dbbb25",
+    "source": "shared/a96b6651cf3a0dd5cef9382c861c548ec7230719171c5f85aee172f302dbbb25/vite.config.ts"
   },
   "canonical_repro/interaction_spec.json": {
     "mode": 420,
-    "sha256": "296086e3e88c3527d536e32b4409b35d0e3902ae1d81be24d92868d8ed3d3cb8",
-    "source": "shared/296086e3e88c3527d536e32b4409b35d0e3902ae1d81be24d92868d8ed3d3cb8/interaction_spec.json"
+    "sha256": "60c3c0c90691f11a57757404a0a34d7480a64956b4d424d15644d02108ed30a7",
+    "source": "shared/60c3c0c90691f11a57757404a0a34d7480a64956b4d424d15644d02108ed30a7/interaction_spec.json"
   },
   "canonical_repro/legacy/construction/scripts/build_subject_package.sh": {
     "mode": 493,
@@ -61,18 +61,18 @@
   },
   "canonical_repro/legacy/public/repro/app/playwright.config.ts": {
     "mode": 420,
-    "sha256": "da4c86f2f31d72aecb0731d2d19f3af14eefcbe683f606d733e898456dca1d26",
-    "source": "shared/da4c86f2f31d72aecb0731d2d19f3af14eefcbe683f606d733e898456dca1d26/playwright.config.ts"
+    "sha256": "f3be4f010732fcb368debcbad61d061bf5fd7b10751711113318a433061525e3",
+    "source": "shared/f3be4f010732fcb368debcbad61d061bf5fd7b10751711113318a433061525e3/playwright.config.ts"
   },
   "canonical_repro/legacy/public/repro/app/scenario.spec.ts": {
     "mode": 420,
-    "sha256": "4bd4aac0f59dfe2654c476f7ea5a325a95e5234cfde8018a2eea8583bc03d7a6",
-    "source": "shared/4bd4aac0f59dfe2654c476f7ea5a325a95e5234cfde8018a2eea8583bc03d7a6/scenario.spec.ts"
+    "sha256": "2a78ce812f2e91687c71bceca6fadd4f0b3e387d8c912f5ba10497064763794d",
+    "source": "shared/2a78ce812f2e91687c71bceca6fadd4f0b3e387d8c912f5ba10497064763794d/scenario.spec.ts"
   },
   "canonical_repro/legacy/public/repro/app/src/main.tsx": {
     "mode": 420,
-    "sha256": "c63f973975f3bf59178a7542839c26a5cd88b9baa80eedb1f89e00a2f23231ae",
-    "source": "shared/c63f973975f3bf59178a7542839c26a5cd88b9baa80eedb1f89e00a2f23231ae/main.tsx"
+    "sha256": "63ba4759185b56d95053269f08bd967edc3267a527c2871944cfc17aea875a24",
+    "source": "shared/63ba4759185b56d95053269f08bd967edc3267a527c2871944cfc17aea875a24/main.tsx"
   },
   "canonical_repro/legacy/public/repro/app/tsconfig.json": {
     "mode": 420,
@@ -81,8 +81,8 @@
   },
   "canonical_repro/legacy/public/repro/app/vite.config.ts": {
     "mode": 420,
-    "sha256": "6d6dd90b7b416df7385a92f4f0a8eaa51fee328e3e8121730f69229a0c0d661d",
-    "source": "shared/6d6dd90b7b416df7385a92f4f0a8eaa51fee328e3e8121730f69229a0c0d661d/vite.config.ts"
+    "sha256": "a96b6651cf3a0dd5cef9382c861c548ec7230719171c5f85aee172f302dbbb25",
+    "source": "shared/a96b6651cf3a0dd5cef9382c861c548ec7230719171c5f85aee172f302dbbb25/vite.config.ts"
   },
   "canonical_repro/legacy/public/repro/scripts/container.sh": {
     "mode": 493,
@@ -96,13 +96,13 @@
   },
   "canonical_repro/oracle/oracle.json": {
     "mode": 420,
-    "sha256": "c65dec2ef84644a90911dc02c57ec212a457883a99b189fc579342f83e92b366",
-    "source": "shared/c65dec2ef84644a90911dc02c57ec212a457883a99b189fc579342f83e92b366/oracle.json"
+    "sha256": "f5071675a98dcd1f9bd9260acbdae677392cfa957258c0a979a876c5a41ce6fb",
+    "source": "shared/f5071675a98dcd1f9bd9260acbdae677392cfa957258c0a979a876c5a41ce6fb/oracle.json"
   },
   "canonical_repro/playwright/scenario.spec.ts": {
     "mode": 420,
-    "sha256": "35353310242ea51e97e95b789474d327943f868a63198e411a88e40fea99e621",
-    "source": "shared/35353310242ea51e97e95b789474d327943f868a63198e411a88e40fea99e621/scenario.spec.ts"
+    "sha256": "2a78ce812f2e91687c71bceca6fadd4f0b3e387d8c912f5ba10497064763794d",
+    "source": "shared/2a78ce812f2e91687c71bceca6fadd4f0b3e387d8c912f5ba10497064763794d/scenario.spec.ts"
   },
   "canonical_repro/scripts/validate.sh": {
     "mode": 493,

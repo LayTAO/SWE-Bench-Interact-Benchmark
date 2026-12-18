@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ariakit__ariakit-6344"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Dialog with getPersistentElements closes on focus into a persistent element if the dialog hasn't been focused yet (autoFocusOnShow={false})"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:3f8de09cdfd3590ed27983f42cbf042fc848833a1d7e82965af08479c93055ea"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

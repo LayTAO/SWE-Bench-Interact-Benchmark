@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/mantinedev__mantine-9046"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "notification closes while hovered when autoClose is enabled"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:121aabbb625d98af4af4e66b4b691c7d4aab3d9e634f20516a56e752e108b465"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

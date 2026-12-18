@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/react-bootstrap__react-bootstrap-6514"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Bug: keyboard param doesn't work for modals"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:7012bbf95bc0d4cc75310b1ee8828352ccf1da0f4dd571a0cfa9cd37e63dc3ff"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

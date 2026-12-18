@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/melt-ui__melt-ui-945"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Tooltips stays open after scrolling away from trigger"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:1804a0934c9637b63ce4bfa396bbc6811479a593902337f32b19cc8d65c24844"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

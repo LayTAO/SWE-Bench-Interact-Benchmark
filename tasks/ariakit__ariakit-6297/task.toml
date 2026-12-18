@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ariakit__ariakit-6297"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "ComboboxItem steals focus and overwrites the combobox value on Ctrl/Cmd shortcuts when virtual focus is disabled"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:71322b7f35e269a5a0c536bcb75b0e00fa0220b4abe6992e8be3ca8c93e2f4af"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ariakit__ariakit-6310"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Reopened portaled Popover doesn't receive focus when a hidden element comes first in its content"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:628010c71c7a2e6a1208e6f3a9a1c9184899a9449187fdfb8897966f13a65f08"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/sl-design-system__components-3150"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "sl-select dropdown closes when clicking listbox scrollbar inside a modal dialog"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:c044c26a25a58a8354e1c6d0b674b60892165d6d13d31b53b0416d3f4aed2ce5"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

@@ -24,6 +24,7 @@ def prepare(root: Path, output: Path, instances=None, source_provider=None) -> d
     from validate import validate
     from source import fetch_base
     validate(root)
+    release = json.loads((root / 'release.json').read_text())
     cohort = json.loads((root / 'cohort.json').read_text())
     selected = cohort['instance_ids'] if instances is None else instances
     if not selected or len(selected) != len(set(selected)) or not set(selected) <= set(cohort['instance_ids']):
@@ -89,14 +90,14 @@ def prepare(root: Path, output: Path, instances=None, source_provider=None) -> d
         'expected_count': len(selected), 'full_cohort_count': len(cohort['instance_ids'])}, indent=2) + '\n')
     (output / 'build-inputs.json').write_text(json.dumps(inputs, indent=2) + '\n')
     (output / 'runtime/prepared.json').write_text(json.dumps({
-        'cohort': cohort['release_id'], 'tasks': len(selected), 'distribution': 'source-build',
+        'cohort': cohort['release_id'], 'tasks': len(selected), 'distribution': release['distribution'],
         'source_manifest_sha256': hashlib.sha256((root / 'MANIFEST.sha256').read_bytes()).hexdigest(),
     }, indent=2) + '\n')
     job = json.loads((root / 'job.example.json').read_text())
     job['datasets'] = [{'path': str((output / 'tasks').resolve())}]
     (output / 'job.json').write_text(json.dumps(job, indent=2) + '\n')
     return {'tasks': len(selected), 'output': str(output), 'images_built': 0,
-            'build_on_harbor_start': True}
+            'pinned_agent_images': len(selected), 'build_on_harbor_start': ['verifier']}
 
 
 if __name__ == '__main__':

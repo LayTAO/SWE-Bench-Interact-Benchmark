@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ariakit__ariakit-6346"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Tabs in a Select/Combobox popover: the first setSelectedId after the popover opens or toggles doesn't update the active tab"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:663073b128536c1f19eecf1a5e94dbc008e980fa964fdb359501f8403d57d45d"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

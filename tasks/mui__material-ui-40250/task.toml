@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/mui__material-ui-40250"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[autocomplete] Options list scrolls to the top if more options are added after pulling the scroll handle to the bottom"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:1dfe1a0b2a08c7ce3f5fbd25e4860aad1dc3490de31afe3751bb144674b85b90"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

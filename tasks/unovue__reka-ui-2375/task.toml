@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2375"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "PinInput placeholder after typing"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:7f43215b78922cd14c753ddda3de491a5769d90955991b933f418949c1feaf36"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

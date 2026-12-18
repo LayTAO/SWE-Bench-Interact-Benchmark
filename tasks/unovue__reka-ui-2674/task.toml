@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2674"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: Dropdown inside dialog strips pointer-events style from body"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:a50400012ca7d674b1f130ac7a420370d7ad5d4b7a5e8e104ae8c8ba1c31213d"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

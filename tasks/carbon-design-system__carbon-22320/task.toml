@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/carbon-design-system__carbon-22320"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "MultiSelect 展开并选择选项后按 Tab，下拉框收起，但焦点没有进入正确的后续元素。"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:abb8c879f051679b0ce5043361de4a1fd85401a413f13739658f814f0292ba5d"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

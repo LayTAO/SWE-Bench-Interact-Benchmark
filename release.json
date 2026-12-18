@@ -1,11 +1,12 @@
 {
+  "agent_platform": "linux/amd64",
   "builds_verified": false,
-  "distribution": "source-build",
+  "distribution": "prebuilt-agent-source-verifier",
   "dockerfiles": 206,
   "harbor_version": "0.22.0",
   "images_rebuilt": false,
   "material_references": 2645,
-  "ready_made_task_images_required": false,
+  "pinned_agent_images": 103,
   "reference_repairs_included": false,
   "repositories": 28,
   "resource_memory_mb": {
@@ -13,10 +14,11 @@
     "8192": 7
   },
   "runtime_verified": false,
+  "source_build_fallback": true,
   "status": "candidate",
   "tasks": 103,
   "test_selection": "unchanged; repeated assertion names preserved",
   "trajectories_included": false,
-  "unique_material_files": 1549,
-  "version": "0.3.0-source-candidate"
+  "unique_material_files": 1548,
+  "version": "0.4.0-candidate"
 }

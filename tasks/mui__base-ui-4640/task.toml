@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/mui__base-ui-4640"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[dialog] Scroll locking handoff with non-base-ui modal overlays"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:0de46c598df5fb1704f1b9e8b84a0f7662ec8b2e5232e19d9dfccbb8c69e2414"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

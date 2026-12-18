@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/adobe__react-spectrum-5973"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Tabs should expose keyboard focus state"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:f725cf77af336251dc8f59ae28622363dd5298d4af8026ab9bed4118ac94cf5e"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

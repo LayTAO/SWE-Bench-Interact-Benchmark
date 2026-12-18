@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/unovue__reka-ui-2580"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "[Bug]: TimeField doesn't change focus when pressing the 0 key on 12 hour locales"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:9296a8dee9c8341ae93de401388ac56acc5190ddd28acdfd35473056d31d1cc0"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

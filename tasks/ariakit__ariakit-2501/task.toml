@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/ariakit__ariakit-2501"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "`inert` attribute is not removed after nested dialog is closed"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:22481f43db03b8275edefaebb2fcbb08a6bff56b3959ad62f3d2dee03ed3fda0"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2

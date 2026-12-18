@@ -2,7 +2,7 @@ schema_version = "1.4"
 
 [task]
 name = "laytao/heroui-inc__heroui-3276"
-version = "0.3.0-source-candidate"
+version = "0.4.0-candidate"
 description = "Select 再次点击时无法关闭"
 
 [metadata]
@@ -16,6 +16,7 @@ allowed_hosts = ["api.openai.com", "auth.openai.com", "chatgpt.com"]
 timeout_sec = 1800.0
 
 [environment]
+docker_image = "docker.io/ltao615/swe-bench-interact@sha256:7d90679f505cdeb2fa3bbcbf104adb8604d472bcf04736316d25952bae0dba2c"
 build_timeout_sec = 1800.0
 os = "linux"
 cpus = 2
